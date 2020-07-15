@@ -8,7 +8,7 @@ Watson Discovery is an award-winning AI-powered search technology that uses text
 
 ### Link: https://cloud.ibm.com/docs/discovery?topic=discovery-getting-started
 
-Business Case:
+## Business Case
 
 
 
