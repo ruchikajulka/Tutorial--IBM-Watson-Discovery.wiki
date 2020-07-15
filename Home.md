@@ -28,6 +28,7 @@ Using Watson Assistant, we will use a standard customer care dialog to handle a 
 * https://www.youtube.com/watch?v=-yniuX-Poyw
 * https://github.com/ibm/watson-discovery-sdu-with-assistant
 * https://s3.amazonaws.com/media.mediapost.com/uploads/InsightEngines.pdf
+* https://www.youtube.com/watch?v=9p9WWTEKrMM
 
 
 
