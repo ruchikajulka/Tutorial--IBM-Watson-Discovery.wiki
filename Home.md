@@ -11,9 +11,9 @@ Watson Discovery is an award-winning AI-powered search technology that uses text
 ## Business Case
 
 ### References:
-https://www.youtube.com/watch?v=Jpr3wVH3FVA
-https://www.youtube.com/watch?v=-yniuX-Poyw
-https://github.com/ibm/watson-discovery-sdu-with-assistant
+* https://www.youtube.com/watch?v=Jpr3wVH3FVA
+* https://www.youtube.com/watch?v=-yniuX-Poyw
+* https://github.com/ibm/watson-discovery-sdu-with-assistant
 
 
 
