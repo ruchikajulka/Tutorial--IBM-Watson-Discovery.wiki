@@ -1,1 +1,3 @@
-### Welcome to the Tutorial--IBM-Watson-Assistant- wiki!
+### Welcome to the Tutorial--IBM-Watson-Discovery- wiki!
+
+
