@@ -17,8 +17,8 @@ Lite plans: PDF, Word, PowerPoint, Excel, JSON, HTML
 Advanced plans: PDF, Word, PowerPoint, Excel, PNG, TIFF, JPG, JSON, HTML 
 
 ## Business Case
-Enhance customer helpdesks with Smart Document Understanding. Using the Watson Discovery Smart Document Understanding (SDU) feature, we will enhance the Discovery model so that queries will be better focused to only search the most relevant information found in a typical owner's manual.
-Using Watson Assistant, we will use a standard customer care dialog to handle a typical conversation between a customer and a company representative. When a customer question involves the operation of a product, the Assistant dialog will communicate with the Discovery service using a webhook. 
+Retrieve important information from an insurance document quickly using Smart Document Understanding. Using the Watson Discovery Smart Document Understanding (SDU) feature, we will enhance the Discovery model so that queries will be better focused to only search the most relevant information found in a typical insurance policy.
+Using Watson Assistant, we will use a standard customer care dialog to handle a typical conversation between a customer and an Insurance company representative. When a customer question involves a particular clause in the policy, the Assistant dialog will communicate with the Discovery service using a webhook. 
 
 
 
@@ -27,6 +27,10 @@ Using Watson Assistant, we will use a standard customer care dialog to handle a 
 * https://www.youtube.com/watch?v=Jpr3wVH3FVA
 * https://www.youtube.com/watch?v=-yniuX-Poyw
 * https://github.com/ibm/watson-discovery-sdu-with-assistant
+* https://s3.amazonaws.com/media.mediapost.com/uploads/InsightEngines.pdf
+
+
+
 
 
 
