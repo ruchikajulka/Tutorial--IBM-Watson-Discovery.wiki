@@ -20,6 +20,10 @@ Advanced plans: PDF, Word, PowerPoint, Excel, PNG, TIFF, JPG, JSON, HTML
 Retrieve important information from an insurance document quickly using Smart Document Understanding. Using the Watson Discovery Smart Document Understanding (SDU) feature, we will enhance the Discovery model so that queries will be better focused to only search the most relevant information found in a typical insurance policy.
 Using Watson Assistant, we will use a standard customer care dialog to handle a typical conversation between a customer and an Insurance company representative. When a customer question involves a particular clause in the policy, the Assistant dialog will communicate with the Discovery service using a webhook. 
 
+## Lets Begin
+
+### Step 1: 
+Login to Queens IBM Portal - https://idaas.iam.ibm.com/idaas/mtfim/sps/authsvc?PolicyId=urn:ibm:security:authentication:asf:basicldapuser
 
 
 ## References:
