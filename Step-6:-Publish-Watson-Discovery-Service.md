@@ -21,7 +21,7 @@
 * Now we will define the parameters for the action, add the following 4 parameters and enter the parameter values the same as what we captured previously (by clicking “API” button”). Click “Save”.
 ![](https://user-images.githubusercontent.com/44070137/87861883-a0a83e00-c918-11ea-8838-f07b1a9a02c7.jpg)
  
-* Next, Go to the Code tab and copy the code from code.js file. Click “Invoke” to test your cloud function. 
+* Next, Go to the Code tab and copy the code from code.js file, you can find the code.js file under the code folder. Click “Invoke” to test your cloud function. 
 ![](https://user-images.githubusercontent.com/44070137/87861884-a140d480-c918-11ea-9d21-5555f57290ad.jpg)
  
 * The last step is to enable cloud function as web action i.e. expose it as API. Keep a note of this HTTP URL, this will be used by an application which will call this service.
