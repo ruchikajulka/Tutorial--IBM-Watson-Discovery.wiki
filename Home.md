@@ -17,7 +17,7 @@ Lite plans: PDF, Word, PowerPoint, Excel, JSON, HTML
 Advanced plans: PDF, Word, PowerPoint, Excel, PNG, TIFF, JPG, JSON, HTML 
 
 ## Business Case
-Retrieve product information from an lengthy product manual quickly using Smart Document Understanding. Using the Watson Discovery Smart Document Understanding (SDU) feature, we will enhance the Discovery model to return us the most accurate answers from the product manual.
+Retrieve product information from a lengthy product manual quickly using Smart Document Understanding. Using the Watson Discovery Smart Document Understanding (SDU) feature, we will enhance the Discovery model to return us the most accurate answers from the product manual.
 Using Watson Assistant, we will use a standard customer care dialog to handle a typical conversation between a customer and a chatbot. When a customer question is about product information like a specification or a particular functionality, the Assistant dialog will call with the Watson Discovery API using a webhook. 
 
 ## Some Important terms which will help us understand IBM cloud platform capabilities used for building this PaaS experiment:
@@ -27,7 +27,7 @@ A webhook is a mechanism that allows you to call out to an external program base
 
 In our experiment, the webhook will communicate with an IBM Cloud Functions web action, which is connected to the Watson Discovery service.
 
-## The architecture of Our Experiment
+## The Architecture of Our Experiment
 * The document is annotated using Watson Discovery SDU
 * The customer interacts with a chatbot (IBM Watson Assistant).
 * If the user asks a product operation question, a search query is passed to a predefined IBM Cloud Functions action.
@@ -39,7 +39,7 @@ In our experiment, the webhook will communicate with an IBM Cloud Functions web 
 ### Step 1: 
 Login to Queens IBM Portal (use your Queen's id)- https://cloud.ibm.com/ 
 ### Step 2: 
-Create Watson Discovery Service
+Create the Watson Discovery Service
 ### Step 3: 
 Upload Data
 ### Step 4: 
@@ -49,7 +49,7 @@ Validate Results
 ### Step 7: 
 Publish Watson Discovery Service
 ### Step 8 (optional):
-Consume Watson Discovery Service  
+Create Watson Assistant (chatbot) and Consume Watson Discovery Service  
 
 
 ## References:
