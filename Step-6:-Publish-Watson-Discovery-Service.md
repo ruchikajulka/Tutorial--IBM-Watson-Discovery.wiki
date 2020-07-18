@@ -1,15 +1,16 @@
 ### Step 6: Publish Watson Discovery Service
 
-## In the next few steps, we will see how we can deploy/publish the Watson discovery service as an API.
+### In the next few steps, we will see how we can deploy/publish the Watson discovery service as an API.
 
 * Keep a note of the important api parameters by clicking on to th “api” button
 ![](https://user-images.githubusercontent.com/44070137/87861878-a00fa780-c918-11ea-9fdc-38524bd1073c.jpg)
  
+
 * As shown below from the main dashboard screen, we will get the auto-generated service URL
 ![](https://user-images.githubusercontent.com/44070137/87861879-a00fa780-c918-11ea-96ad-079db2e89785.jpg)
  
 
-## Next, we will create a cloud function by following the below steps –
+### Next, we will create a cloud function by following the below steps –
 
 * Search for function as shown below:
 ![](https://user-images.githubusercontent.com/44070137/87861880-a0a83e00-c918-11ea-8878-2404a9c62768.jpg)
