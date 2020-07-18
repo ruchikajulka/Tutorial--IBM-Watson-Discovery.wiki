@@ -1,4 +1,4 @@
-# Welcome to the Tutorial--IBM-Watson-Discovery- wiki!
+![login](Tutorial--IBM-Watson-Discovery/source/img/login_step1.jpg)# Welcome to the Tutorial--IBM-Watson-Discovery- wiki!
 
 ## Introduction
 
@@ -24,6 +24,8 @@ Using Watson Assistant, we will use a standard customer care dialog to handle a 
 
 ### Step 1: 
 Login to Queens IBM Portal (use your Queen's id)- https://cloud.ibm.com/ 
+![login](Tutorial--IBM-Watson-Discovery/source/img/login_step1.jpg)
+
 
 
 ## References:
