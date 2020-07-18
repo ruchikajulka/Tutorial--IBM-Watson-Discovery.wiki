@@ -15,18 +15,17 @@ This is an optional step. In the next couple of screenshots, we will see how we 
 ![](https://user-images.githubusercontent.com/44070137/87862049-de599680-c919-11ea-8ad7-689092110354.jpg)
  
 *Next step is to configure the webhook, here we will enter the API URL which we received in the last step while creating the cloud function in Step 7.
- 
+![](https://user-images.githubusercontent.com/44070137/87862051-de599680-c919-11ea-96f9-37b9e404b1f4.png) 
 
- 
-
-* Configure the “dialog” as shown in the screenshot below:
-  Enable “Webhooks”:
+* Configure the “dialog”
+  1. add a new node as shown in the screenshot below:
+![](https://user-images.githubusercontent.com/44070137/87862052-def22d00-c919-11ea-8020-9da966e5da9a.png)
+  2. Enable “Webhooks”:
 ![](https://user-images.githubusercontent.com/44070137/87862053-def22d00-c919-11ea-8b97-445bb8909276.png)
-  Specify response, exactly the same as shown below:
+  3. Specify response, exactly the same as shown below:
 ![](https://user-images.githubusercontent.com/44070137/87862054-def22d00-c919-11ea-9a1f-3ff8e73a1bba.jpg)
- 
-Define input and output parameters exactly the same as shown in the screenshots below
- 
+  4. Define input and output parameters exactly the same as shown in the screenshots below
+![](https://user-images.githubusercontent.com/44070137/87862050-de599680-c919-11ea-80ae-2b25f953ee56.jpg)
 
 * Let’s "try now", we will validate if the chatbot is calling discovery service.
 Make sure your URL as “.json” extension in the end. 
