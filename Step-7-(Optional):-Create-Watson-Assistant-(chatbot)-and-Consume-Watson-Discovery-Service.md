@@ -14,7 +14,7 @@ This is an optional step. In the next couple of screenshots, we will see how we 
 * Next, add some example questions as shown below
 ![](https://user-images.githubusercontent.com/44070137/87862049-de599680-c919-11ea-8ad7-689092110354.jpg)
  
-*Next step is to configure the webhook, here we will enter the API URL which we received in the last step while creating the cloud function in Step 7.
+* Next step is to configure the webhook, here we will enter the API URL which we received in the last step while creating the cloud function in Step 7.
 ![](https://user-images.githubusercontent.com/44070137/87862051-de599680-c919-11ea-96f9-37b9e404b1f4.png) 
 
 * Configure the “dialog”
