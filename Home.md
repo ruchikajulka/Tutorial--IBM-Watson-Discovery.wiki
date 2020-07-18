@@ -39,7 +39,7 @@ In our experiment, the webhook will communicate with an IBM Cloud Functions web 
 ### Step 1: 
 Login to Queens IBM Portal (use your Queen's id)- https://cloud.ibm.com/ 
 ### Step 2: 
-[Create the Watson Discovery Service] {https://github.com/ruchikajulka/Tutorial--IBM-Watson-Discovery/wiki/Step-1-:-Login}
+[Create the Watson Discovery Service] (https://github.com/ruchikajulka/Tutorial--IBM-Watson-Discovery/wiki/Step-1-:-Login)
 ### Step 3: 
 Upload Data
 ### Step 4: 
