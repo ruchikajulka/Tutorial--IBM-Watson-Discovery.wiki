@@ -37,19 +37,19 @@ In our experiment, the webhook will communicate with an IBM Cloud Functions web 
 ## Lets Begin
 
 ### Step 1: 
-Login to Queens IBM Portal (use your Queen's id)- https://cloud.ibm.com/ 
+[Login to Queens IBM Portal](https://github.com/ruchikajulka/Tutorial--IBM-Watson-Discovery/wiki/Step-1-:-Login) 
 ### Step 2: 
-[Create the Watson Discovery Service](https://github.com/ruchikajulka/Tutorial--IBM-Watson-Discovery/wiki/Step-1-:-Login)
+[Create the Watson Discovery Service](https://github.com/ruchikajulka/Tutorial--IBM-Watson-Discovery/wiki/Step-2:-Create-the-Watson-Discovery-Service)
 ### Step 3: 
-Upload Data
+[Upload Data](https://github.com/ruchikajulka/Tutorial--IBM-Watson-Discovery/wiki/Step-3:-Upload-Data)
 ### Step 4: 
-Data Annotation & Model Training
+[Data Annotation & Model Training](https://github.com/ruchikajulka/Tutorial--IBM-Watson-Discovery/wiki/Step-4:-Data-Annotation-&-Model-Training)
 ### Step 5: 
-Validate Results
+[Validate Results](https://github.com/ruchikajulka/Tutorial--IBM-Watson-Discovery/wiki/Step-5:-Validate-Results)
 ### Step 7: 
-Publish Watson Discovery Service
+[Publish Watson Discovery Service](https://github.com/ruchikajulka/Tutorial--IBM-Watson-Discovery/wiki/Step-6:-Publish-Watson-Discovery-Service)
 ### Step 8 (optional):
-Create Watson Assistant (chatbot) and Consume Watson Discovery Service  
+[Create Watson Assistant (chatbot) and Consume Watson Discovery Service](https://github.com/ruchikajulka/Tutorial--IBM-Watson-Discovery/wiki/Step-7-(Optional):-Create-Watson-Assistant-(chatbot)-and-Consume-Watson-Discovery-Service)  
 
 
 ## References:
