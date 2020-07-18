@@ -24,7 +24,7 @@ Using Watson Assistant, we will use a standard customer care dialog to handle a 
 
 ### Step 1: 
 Login to Queens IBM Portal (use your Queen's id)- https://cloud.ibm.com/ 
-![login screen](https://github.com/ruchikajulka/Tutorial--IBM-Watson-Discovery/source/img/login_step1)
+![](https://github.com/ruchikajulka/Tutorial--IBM-Watson-Discovery/source/img/login_step1.jpg)
 
 ## References:
 * https://cloud.ibm.com/docs/discovery?topic=discovery-getting-started
