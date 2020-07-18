@@ -4,16 +4,13 @@ Step 2: Create Watson Discovery Service: Search for “discovery” service as s
  
 Select discovery and click “Create” to create the discovery service.
 ![](https://user-images.githubusercontent.com/44070137/87861531-25915880-c915-11ea-9c14-fccacee9e85e.jpg)
+
+On the dashboard screen, you should now see your Watson Discovery service
+![](https://user-images.githubusercontent.com/44070137/87861562-67ba9a00-c915-11ea-9b82-8b6db75c70fe.jpg)
  
  
 
-Step 3: Upload Data: Launch Watson discovery and upload the document.
 
- 
-
- 
-
-Name the collection under which data will be stored.
  
  
 
