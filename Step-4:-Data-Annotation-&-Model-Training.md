@@ -1,4 +1,4 @@
-Step 4: Data Annotation & Model Training
+# Step 4: Data Annotation & Model Training
 
 * Now we will configure the data, click “Configure data” as shown below:
 ![](https://user-images.githubusercontent.com/44070137/87861729-0dbad400-c917-11ea-8780-ecc8942d1173.jpg)
