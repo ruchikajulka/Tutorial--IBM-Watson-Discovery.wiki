@@ -32,7 +32,7 @@ In our experiment, the webhook will communicate with an IBM Cloud Functions web 
 * The customer interacts with a chatbot (IBM Watson Assistant).
 * If the user asks a product operation question, a search query is passed to a predefined IBM Cloud Functions action.
 * The Cloud Functions action will query the Watson Discovery service and return the results back to the chatbot.
-![architecture_dia](img/architecture_dis.png)
+![architecture_dia](https://user-images.githubusercontent.com/44070137/87861416-fb8b6680-c913-11ea-9fd0-fcdc7028f53f.png)
 
 ## Lets Begin
 
