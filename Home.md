@@ -1,4 +1,4 @@
-![login](Tutorial--IBM-Watson-Discovery/source/img/login_step1.jpg)# Welcome to the Tutorial--IBM-Watson-Discovery- wiki!
+# Welcome to the Tutorial--IBM-Watson-Discovery- wiki!
 
 ## Introduction
 
@@ -17,8 +17,22 @@ Lite plans: PDF, Word, PowerPoint, Excel, JSON, HTML
 Advanced plans: PDF, Word, PowerPoint, Excel, PNG, TIFF, JPG, JSON, HTML 
 
 ## Business Case
-Retrieve important information from an insurance document quickly using Smart Document Understanding. Using the Watson Discovery Smart Document Understanding (SDU) feature, we will enhance the Discovery model so that queries will be better focused to only search the most relevant information found in a typical insurance policy.
-Using Watson Assistant, we will use a standard customer care dialog to handle a typical conversation between a customer and an Insurance company representative. When a customer question involves a particular clause in the policy, the Assistant dialog will communicate with the Discovery service using a webhook. 
+Retrieve product information from an lengthy product manual quickly using Smart Document Understanding. Using the Watson Discovery Smart Document Understanding (SDU) feature, we will enhance the Discovery model to return us the most accurate answers from the product manual.
+Using Watson Assistant, we will use a standard customer care dialog to handle a typical conversation between a customer and a chatbot. When a customer question is about product information like a specification or a particular functionality, the Assistant dialog will call with the Watson Discovery API using a webhook. 
+
+## Some Important terms which will help us understand IBM cloud platform capabilities used for building this PaaS experiment:
+
+### What is a webhook?
+A webhook is a mechanism that allows you to call out to an external program based on something happening in your program. When used in a Watson Assistant dialog skill, a webhook is triggered when the Assistant processes a node that has a webhook enabled. The webhook collects data that you specify or that you collect from the user during the conversation and save in context variables, and sends the data to the Webhook request URL as an HTTP POST request. The URL that receives the webhook is the listener. It performs a predefined action using the information that is provided by the webhook as specified in the webhook definition and can optionally return a response.
+
+In our experiment, the webhook will communicate with an IBM Cloud Functions web action, which is connected to the Watson Discovery service.
+
+## The architecture of Our Experiment
+* The document is annotated using Watson Discovery SDU
+* The customer interacts with a chatbot (IBM Watson Assistant).
+* If the user asks a product operation question, a search query is passed to a predefined IBM Cloud Functions action.
+* The Cloud Functions action will query the Watson Discovery service and return the results back to the chatbot.
+
 
 ## Lets Begin
 
