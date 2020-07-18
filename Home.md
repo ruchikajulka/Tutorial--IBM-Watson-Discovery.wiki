@@ -24,7 +24,7 @@ Using Watson Assistant, we will use a standard customer care dialog to handle a 
 
 ### Step 1: 
 Login to Queens IBM Portal - https://idaas.iam.ibm.com/idaas/mtfim/sps/authsvc?PolicyId=urn:ibm:security:authentication:asf:basicldapuser
-
+![login screen](https://github.com/ruchikajulka/Tutorial--IBM-Watson-Discovery/source/img/login_step1)
 
 ## References:
 * https://cloud.ibm.com/docs/discovery?topic=discovery-getting-started
